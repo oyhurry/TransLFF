@@ -1,0 +1,7 @@
+python run.py --model TransLFF --data custom --pred_len 96 --root_path=./data/ --data_path=traffic.csv --enc_in 862 --dec_in 862 --c_out 862 --model_id traffic_96 --is_training 1 --fusion_steps 3 --learning_rate 0.001 --batch_size 16 --e_layers 3 --d_model 512 --d_ff 2048 --n_heads 4 --f_nhead 2 --train_epochs 20
+
+python run.py --model TransLFF --data custom --pred_len 192 --root_path=./data/ --data_path=traffic.csv --enc_in 862 --dec_in 862 --c_out 862 --model_id traffic_192 --is_training 1 --fusion_steps 3 --learning_rate 0.001 --batch_size 16 --e_layers 3 --d_model 512 --d_ff 2048 --n_heads 4 --f_nhead 2 --train_epochs 20
+
+python run.py --model TransLFF --data custom --pred_len 336 --root_path=./data/ --data_path=traffic.csv --enc_in 862 --dec_in 862 --c_out 862 --model_id traffic_336 --is_training 1 --fusion_steps 3 --learning_rate 0.001 --batch_size 16 --e_layers 3 --d_model 512 --d_ff 2048 --n_heads 4 --f_nhead 2 --train_epochs 20
+
+python run.py --model TransLFF --data custom --pred_len 720 --root_path=./data/ --data_path=traffic.csv --enc_in 862 --dec_in 862 --c_out 862 --model_id traffic_720 --is_training 1 --fusion_steps 3 --learning_rate 0.001 --batch_size 16 --e_layers 3 --d_model 512 --d_ff 2048 --n_heads 4 --f_nhead 2 --train_epochs 20

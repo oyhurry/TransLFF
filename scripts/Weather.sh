@@ -1,0 +1,7 @@
+python run.py --data custom --root_path ./data/ --data_path weather.csv --target OT --train_epochs 20 --devices 0 --pred_len 96 --model_id weather_96 --d_model 1024 --d_ff 1024 --e_layers 2 --enc_in 21 --dec_in 21 --c_out 21 --is_training 1 --model TransLFF --batch_size 16 --f_nhead 1 --n_heads 2
+
+python run.py --data custom --root_path ./data/ --data_path weather.csv --target OT --train_epochs 20 --devices 0 --pred_len 192 --model_id weather_192 --d_model 1024 --d_ff 512 --e_layers 2 --enc_in 21 --dec_in 21 --c_out 21 --is_training 1 --model TransLFF --batch_size 16 --f_nhead 1 --n_heads 2
+
+python run.py --data custom --root_path ./data/ --data_path weather.csv --target OT --train_epochs 20 --devices 0 --pred_len 336 --model_id weather_336 --d_model 1024 --d_ff 1024 --e_layers 2 --enc_in 21 --dec_in 21 --c_out 21 --is_training 1 --model TransLFF --batch_size 16 --f_nhead 2 --n_heads 4
+
+python run.py --data custom --root_path ./data/ --data_path weather.csv --target OT --train_epochs 20 --devices 0 --pred_len 720 --model_id weather_720 --d_model 512 --d_ff 512 --e_layers 2 --enc_in 21 --dec_in 21 --c_out 21 --is_training 1 --model TransLFF --batch_size 16 --f_nhead 1 --n_heads 2

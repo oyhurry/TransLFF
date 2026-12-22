@@ -1,0 +1,7 @@
+python run.py --is_training 1 --model TransLFF --data custom --root_path ./data/ --data_path electricity.csv --target OT --train_epochs 20 --devices 0 --pred_len 96 --model_id ECL_96 --d_model 1024 --d_ff 2048 --e_layers 1 --enc_in 321 --dec_in 321 --c_out 321 --learning_rate 0.0005 --batch_size 16 --n_heads 2 --f_nhead 1
+
+python run.py --is_training 1 --model TransLFF --data custom --root_path ./data/ --data_path electricity.csv --target OT --train_epochs 20 --devices 0 --pred_len 192 --model_id ECL_192 --d_model 1024 --d_ff 2048 --e_layers 1 --enc_in 321 --dec_in 321 --c_out 321 --learning_rate 0.0005 --batch_size 16 --n_heads 2 --f_nhead 1
+
+python run.py --is_training 1 --model TransLFF --data custom --root_path ./data/ --data_path electricity.csv --target OT --train_epochs 20 --devices 0 --pred_len 336 --model_id ECL_336 --d_model 1024 --d_ff 2048 --e_layers 1 --enc_in 321 --dec_in 321 --c_out 321 --learning_rate 0.0005 --batch_size 16 --n_heads 2 --f_nhead 1
+
+python run.py --is_training 1 --model TransLFF --data custom --root_path ./data/ --data_path electricity.csv --target OT --train_epochs 20 --devices 0 --pred_len 720 --model_id ECL_720 --d_model 1024 --d_ff 2048 --e_layers 1 --enc_in 321 --dec_in 321 --c_out 321 --learning_rate 0.0005 --batch_size 16 --n_heads 2 --f_nhead 1

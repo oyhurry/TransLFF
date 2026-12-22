@@ -1,0 +1,7 @@
+python run.py --is_training 1 --model TransLFF --data Solar --root_path ./data/ --data_path solar_AL.txt --target POWER_136 --enc_in 137 --dec_in 137 --c_out 137 --learning_rate 0.0005 --train_epochs 20 --pred_len 96 --model_id solar_96 --d_model 512 --d_ff 512 --e_layers 2 --fusion_steps 3 --n_heads 8 --f_nhead 4
+
+python run.py --is_training 1 --model TransLFF --data Solar --root_path ./data/ --data_path solar_AL.txt --target POWER_136 --enc_in 137 --dec_in 137 --c_out 137 --learning_rate 0.0005 --train_epochs 20 --pred_len 192 --model_id solar_192 --d_model 512 --d_ff 256 --e_layers 2 --fusion_steps 3 --n_heads 2 --f_nhead 1
+
+python run.py --is_training 1 --model TransLFF --data Solar --root_path ./data/ --data_path solar_AL.txt --target POWER_136 --enc_in 137 --dec_in 137 --c_out 137 --learning_rate 0.0005 --train_epochs 20 --pred_len 336 --model_id solar_336 --d_model 512 --d_ff 512 --e_layers 2 --fusion_steps 3 --n_heads 2 --f_nhead 1
+
+python run.py --is_training 1 --model TransLFF --data Solar --root_path ./data/ --data_path solar_AL.txt --target POWER_136 --train_epochs 20 --pred_len 720 --model_id solar_720 --d_model 512 --d_ff 512 --e_layers 3 --enc_in 137 --dec_in 137 --c_out 137 --learning_rate 0.0005 --fusion_steps 3 --n_heads 2 --f_nhead 1
